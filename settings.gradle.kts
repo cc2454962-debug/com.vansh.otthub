@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "VANSH OTT HUB"
 include(":app")
+<uses-permission android:name="android.permission.INTERNET"/>
